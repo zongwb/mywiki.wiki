@@ -4,3 +4,4 @@
 Related commands:
 * hexdump
 * hd
+* man ascii
