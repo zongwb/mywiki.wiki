@@ -1,8 +1,8 @@
-### To find out gcc include path
-    $ gcc -x c -v -E /dev/null
+#### To find out gcc include path
+    `$ gcc -x c -v -E /dev/null
     $ gcc -x c++ -v -E /dev/null
-    $ echo | cpp -Wp, -v
+    $ echo | cpp -Wp, -v`
 
-### To find out preprocessor defines
+#### To find out preprocessor defines
     $ gcc -dM -E - < /dev/null
     
