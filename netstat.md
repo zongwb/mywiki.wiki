@@ -1,8 +1,8 @@
 #### Display listening ports
-    $ netstat -ltunp
+`$ netstat -ltunp`
 
 #### Display all connections
-    $ netstat -atunp
+`$ netstat -atunp`
 
 #### Monitor socket keepalive options
-    $ netstat -c --timer
+`$ netstat -c --timer`
