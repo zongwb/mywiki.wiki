@@ -9,7 +9,7 @@
 
 #### Add default gateway
 `$ sudo ip route add default dev eth0`
- or,  
+  or  
 `$ sudo ip route add default via 10.80.112.254`
 
 
