@@ -7,5 +7,5 @@
 
 
 #### To find out preprocessor defines
-    $ gcc -dM -E - < /dev/null
+`$ gcc -dM -E - < /dev/null`
     
