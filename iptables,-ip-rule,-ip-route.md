@@ -8,8 +8,8 @@
 `$ sudo iptables -A FORWARD -i br0 -o eth0 -j ACCEPT`
 
 #### Add default gateway
-`$ sudo ip route add default dev eth0`
-, or  
+`$ sudo ip route add default dev eth0` 
+  or  
 `$ sudo ip route add default via 10.80.112.254`
 
 
