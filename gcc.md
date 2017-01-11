@@ -1,6 +1,6 @@
 #### To find out gcc include path
-`$ gcc -x c -v -E /dev/null`
-`$ gcc -x c++ -v -E /dev/null`
+`$ gcc -x c -v -E /dev/null` 
+`$ gcc -x c++ -v -E /dev/null` 
 `$ echo | cpp -Wp, -v`
 
 
