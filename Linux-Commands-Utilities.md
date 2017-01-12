@@ -1,4 +1,9 @@
-#### 
+#### Check if a package is installed
+`$ sudo dpkg -s libboost`
+
+`$ sudo apt-cache show libboost`
+
+#### Replace text in multiple files
 `$ find . -name *.go -exec sed -i 's/pattern/replacement/g' {} \; `
 
 #### OS version
