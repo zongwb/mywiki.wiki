@@ -1,8 +1,11 @@
 ### Display hex
-    :%!xxd
+`:%!xxd`
 
 ### Save with sudo
-    :w !sudo tee %
+`:w !sudo tee %`
+
+### Save with sudo
+`:%s/\s\+$//`
 
 Related commands:
 * hexdump
