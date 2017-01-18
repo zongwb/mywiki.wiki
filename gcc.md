@@ -9,3 +9,5 @@
 #### To find out preprocessor defines
 `$ gcc -dM -E - < /dev/null`
     
+#### Generate intermixed source and assemby
+`$ g++ -g -c -Wa,-alh foo.cpp`
