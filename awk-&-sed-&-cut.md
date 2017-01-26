@@ -5,3 +5,6 @@
 
 #### Print selected lines
 `$ sed -n '30000,30002p' file.txt `
+
+#### Print the 4th column separated by a space
+`$ cut -d' ' -f4 keys.done`
