@@ -1,4 +1,5 @@
-## awk - text processing
+#### grep a text file with binary data
+`$ cat -v file.txt | grep <pattern>`
 
 #### Print a column
 `$ awk '{if (length($2)>16) print $2}'`
