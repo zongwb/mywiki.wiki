@@ -8,9 +8,9 @@
 `:%s/\s\+$//`
 
 #### grep in quickfix
-`:vimgrep /an error/ *.c
-:vimgrep /\<FileName\>/ *.h include/*
-:vimgrep /myfunc/ **/*.c`
+`:vimgrep /an error/ *.c`
+`:vimgrep /\<FileName\>/ *.h include/*`
+`:vimgrep /myfunc/ **/*.c`
 
 Related commands:
 * hexdump
