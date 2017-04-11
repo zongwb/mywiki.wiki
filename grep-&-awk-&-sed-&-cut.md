@@ -9,3 +9,6 @@
 
 #### Print the 4th column separated by a space
 `$ cut -d' ' -f4 keys.done`
+
+#### Delete matching lines
+`$ sed -i '/git.garena.com\/shopee-server\/shopee/d' search/*.go`
