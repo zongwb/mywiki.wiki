@@ -10,9 +10,9 @@
 #### Connection recycle (use with care)
 `$ net.ipv4.tcp_tw_recycle=1`
 
-#### Listen queue
+#### Listen queue (accept queue)
 `$ sysctl net.core.somaxconn=1024`
 
-#### Accept queue
+#### Incomplete connection queue
 `$ sysctl net.ipv4.tcp_max_syn_backlog`
 
