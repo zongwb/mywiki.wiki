@@ -6,3 +6,6 @@
 
 #### Monitor socket keepalive options
 `$ netstat -c --timer`
+
+#### Display IO stats every 2 seconds
+`$ iostat -kx 2`
