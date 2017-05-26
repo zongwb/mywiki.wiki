@@ -4,5 +4,5 @@ pstree, strace, ulimit, bd, fg
 `$ date --date="yesterday"`
 
 ##### Show time five days ago
-date --date="5 days ago" 
+`$ date --date="5 days ago" `
 
