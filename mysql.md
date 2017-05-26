@@ -12,3 +12,6 @@
 
 #### Show table structure
 `mysql> describe <table>;`
+
+#### Convert unix time to human readable format
+`mysql> select from_unixtime(123);`
