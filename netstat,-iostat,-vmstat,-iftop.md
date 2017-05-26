@@ -9,3 +9,6 @@
 
 #### Display IO stats every 2 seconds
 `$ iostat -kx 2`
+
+#### Display virtual memory stats every 2 seconds, in MB
+`$ vmstat -S m -w 2`
