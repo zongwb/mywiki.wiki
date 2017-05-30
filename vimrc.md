@@ -1,4 +1,4 @@
-		set nocompatible              " required
+`		set nocompatible              " required
 		filetype off                  " required
 
 		" set the runtime path to include Vundle and initialize
@@ -148,3 +148,4 @@
 
 		" Go lint
 		set rtp+=$GOPATH/src/github.com/golang/lint/misc/vim
+`
