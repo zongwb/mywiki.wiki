@@ -17,4 +17,9 @@
 `$ sed -i '/git.garena.com\/shopee-server\/shopee/d' search/*.go`
 
 #### Compute the average of a column
-`$  awk '{ total += $2; count++ } END { print total/count }' file.txt`
+`$ awk '{ total += $2; count++ } END { print total/count }' file.txt`
+
+`$ count=0; total=0; for i in $( awk '{ print $2; }' file.txt );\
+do total=$(echo $total+$i | bc ); \
+((count++)); done; echo "scale=2; $total / $count" | bc
+5.25`
