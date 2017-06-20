@@ -1,6 +1,9 @@
 #### Show a file's history (with diff)
 `$ git log -p <file>`
 
+#### Revert a file to a specific commit
+`$ git checkout <commit id> -- file1/to/restore file2/to/restore`
+
 #### Change a remote's URL
 `$ git remote set-url origin https://github.com/USERNAME/OTHERREPOSITORY.git`
 
