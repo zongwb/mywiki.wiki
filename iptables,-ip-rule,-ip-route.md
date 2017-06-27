@@ -22,3 +22,5 @@
 
 `$ sudo iptables -I FORWARD -i br0 -s 10.80.117.13 --sport 1000:1010 -m iprange --dst-range 138.198.230.170-138.198.230.172 -o eth0 -j ACCEPT`
 
+#### Maintain established connections while restarting
+`$ sudo iptables -A INPUT -m state --state RELATED,ESTABLISHED -j ACCEPT`
