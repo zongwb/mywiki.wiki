@@ -1,2 +1,11 @@
 #### Find swap usage per process
 `for file in /proc/*/status ; do awk '/VmSwap|Name/{printf $2 " " $3}END{ print ""}' $file; done`
+
+#### To free pagecache:
+`echo 1 > /proc/sys/vm/drop_caches`
+
+#### To free dentries and inodes:
+`echo 2 > /proc/sys/vm/drop_caches`
+
+#### To free pagecache, dentries and inodes:
+`echo 3 > /proc/sys/vm/drop_caches`
