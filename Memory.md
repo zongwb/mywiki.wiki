@@ -1,5 +1,5 @@
 #### Find swap usage per process
-`for file in /proc/*/status ; do awk '/VmSwap|Name/{printf $2 " " $3}END{ print ""}' $file; done`
+`for file in /proc/*/status ; do awk '/VmSwap|Name/{printf $2 " " $3}END{ print ""}' $file; done | sort -k 2 -n -r `
 
 #### To free page cache:
 `echo 1 > /proc/sys/vm/drop_caches`
