@@ -9,3 +9,6 @@
 
 #### To free page cache, dentries and inodes:
 `echo 3 > /proc/sys/vm/drop_caches`
+
+#### Change swappiness
+`echo 1 > /proc/sys/vm/swappiness`
