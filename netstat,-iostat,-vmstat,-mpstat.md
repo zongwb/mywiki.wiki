@@ -1,6 +1,11 @@
 #### Display listening ports
 `$ netstat -ltunp`
 
+#### Display listening ports (MacOS)
+`$ lsof -n -i:$PORT | grep LISTEN`
+`$ lsof -n -i4TCP:$PORT | grep LISTEN`
+`$ lsof -n -iTCP:$PORT | grep LISTEN`
+
 #### Display all connections
 `$ netstat -atunp`
 
