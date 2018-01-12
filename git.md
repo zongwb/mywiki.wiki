@@ -9,3 +9,6 @@
 
 #### Use SSH instead of HTTP(S)
 `$ git config --global url."ssh://git@github.com".insteadOf "https://github.com"`
+
+#### Delete a remote tag
+`$ git push --delete origin tagname`
