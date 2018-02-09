@@ -10,3 +10,6 @@
 #### Replace text in multiple files
 `$ find . -name *.go -exec sed -i 's/pattern/replacement/g' {} \; `
 
+#### Delete files smaller/larger than 30KB in the current directory
+`find /path/to/files* -maxdepth 1 -type f -size -30k -exec rm {} \;`
+`find /path/to/files* -maxdepth 1 -type f -size +30k -exec rm {} \;`
