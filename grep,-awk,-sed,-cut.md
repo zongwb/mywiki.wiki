@@ -16,6 +16,9 @@
 #### Delete matching lines
 `$ sed -i '/git.garena.com\/shopee-server\/shopee/d' search/*.go`
 
+#### Replace text in a file
+`sed -i -e 's/few/asd/g' hello.txt`
+
 #### Compute the average of a column
 `$ awk '{ total += $2; count++ } END { print total/count }' file.txt`
 
