@@ -18,4 +18,5 @@
 
 #### Show process listening on a port
 `lsof -nP -iTCP:$PORT | grep LISTEN`
+
 `lsof -nP -i:$PORT | grep LISTEN`
