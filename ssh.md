@@ -2,5 +2,5 @@
 Put these lines in .ssh/config:
 
     Host bitbucket.org
-        user zongwenbo
+        user username
         proxycommand corkscrew <proxy_ip> <proxy_port> %h %p  ~/.git-proxy.auth
