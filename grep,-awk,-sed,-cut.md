@@ -28,3 +28,14 @@ or
 do total=$(echo $total+$i | bc ); \
 ((count++)); done; echo "scale=2; $total / $count" | bc
 5.25`
+
+####
+`
+$ string="a,b,c,d,e"
+$ echo "${string//,/$'\n'}"  ## Shell parameter expansion
+a
+b
+c
+d
+e
+`
