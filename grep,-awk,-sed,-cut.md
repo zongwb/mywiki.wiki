@@ -4,6 +4,9 @@
 #### grep a text file with binary data
 `$ cat -v file.txt | grep <pattern>`
 
+#### grep from Golang files, ignoring the .git and vendor folder
+`find . -type f -name "*.go" -not -path "./vendor/*" -not -path "./.git/*" | xargs grep -ni --color <search_phrase>`
+
 #### Print 2nd column only if its length is greater than 16
 `$ awk '{if (length($2)>16) print $2}'`
 
